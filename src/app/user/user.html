@@ -1,0 +1,18 @@
+<h2>User CRUD</h2>
+
+<input placeholder="Name" [(ngModel)]="user.name">
+<input placeholder="Email" [(ngModel)]="user.email">
+
+<button (click)="saveUser()">
+  {{ isEdit ? 'Update' : 'Add' }}
+</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let u of users">
+    {{ u.name }} - {{ u.email }}
+    <button (click)="editUser(u)">Edit</button>
+    <button (click)="deleteUser(u.id)">Delete</button>
+  </li>
+</ul>

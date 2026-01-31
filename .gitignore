@@ -42,3 +42,24 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+out-tsc/
+
+# Angular CLI cache
+.angular/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Environment files (if sensitive)
+src/environments/environment*.ts
